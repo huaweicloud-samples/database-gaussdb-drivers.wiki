@@ -9,6 +9,9 @@
 |NodeJS|gaussdb-node|node-postgres||
 |.NET|gaussdb-donet|npgsql||
 
+## 第一阶段目标
+* 驱动可以连接gaussdb，基本功能正常
+* 能够至少支撑一个ORM框架使用该驱动适配
 
 # 命名空间
 
