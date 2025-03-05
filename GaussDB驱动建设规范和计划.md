@@ -1,13 +1,13 @@
 # 总体计划
 
-|语言|驱动名称|对应PostgreSQL驱动|备注|
-|----|----|----|----|
-|JAVA|gaussdb-r2dbc|r2dbc-postgresql||
-|GO|gaussdb-go|pgx||
-|Python|gaussdb-python|psycopg||
-|Python|gaussdb-python-async|asyncpg||
-|NodeJS|gaussdb-node|node-postgres||
-|.NET|gaussdb-donet|npgsql||
+|语言|驱动名称|对应PostgreSQL驱动|ORM框架|备注|
+|----|----|----|----|----|
+|JAVA|gaussdb-r2dbc|r2dbc-postgresql|||
+|GO|gaussdb-go|pgx|||
+|Python|gaussdb-python|psycopg|||
+|Python|gaussdb-python-async|asyncpg|||
+|NodeJS|gaussdb-node|node-postgres|||
+|.NET|gaussdb-donet|npgsql|||
 
 ## 第一阶段目标
 * 驱动可以连接gaussdb，基本功能正常
