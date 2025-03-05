@@ -24,6 +24,10 @@
 
 ## GO
 
+* 驱动名称: gaussdb-go
+* 模块路径: github.com/HuaweiCloudDeveloper/gaussdb-go
+* 包名: gaussdb
+
 # 重构步骤
 
 ## JAVA
@@ -34,9 +38,50 @@
 * 修改认证逻辑
 * 针对GaussDB编译和测试通过
 
+## GO
+
+1. 下载项目，针对PostgreSQL编译和测试通过
+* 下载 pgx 项目源码。
+* 确保项目能够在本地编译并通过所有PostgreSQL的测试用例。
+
+2. 重构模块路径和包名
+* 将模块路径从 github.com/jackc/pgx 修改为 github.com/HuaweiCloudDeveloper/gaussdb-go。
+* 将包名从 pgx 修改为 gaussdb。
+* 更新所有导入路径和包引用。
+
+3. 针对PostgreSQL编译和测试通过
+* 确保在修改模块路径和包名后，项目仍然能够编译并通过所有PostgreSQL的测试用例。
+
+4. 修改认证逻辑
+* 根据GaussDB的认证机制，修改驱动中的认证逻辑。
+* 确保新的认证逻辑能够与GaussDB正常通信。
+
+5. 针对GaussDB编译和测试通过
+* 针对GaussDB进行编译和测试，确保所有功能正常。
+
 # 详细开发任务
 
 ## JAVA
 
 ## GO
+
+1. 下载 pgx 项目源码
+* 使用 go get 命令下载 pgx 项目源码。
+* 确保项目能够在本地编译并通过所有PostgreSQL的测试用例。
+
+2. 重构模块路径和包名
+* 修改 go.mod 文件中的模块路径为 github.com/HuaweiCloudDeveloper/gaussdb-go。
+* 修改所有源码文件中的导入路径和包引用。
+* 更新项目中的文档和注释，确保所有引用都指向新的模块路径和包名。
+
+3. 针对PostgreSQL编译和测试通过
+* 运行 go build 和 go test 命令，确保项目能够编译并通过所有PostgreSQL的测试用例。
+
+4. 修改认证逻辑
+* 根据GaussDB的认证机制，修改驱动中的认证逻辑。
+* 确保新的认证逻辑能够与GaussDB正常通信。
+
+5. 针对GaussDB编译和测试通过
+* 针对GaussDB进行编译和测试，确保所有功能正常。
+* 运行 go build 和 go test 命令，确保项目能够编译并通过所有GaussDB的测试用例。
 
